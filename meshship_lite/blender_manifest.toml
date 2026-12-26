@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "meshship_lite"
+version = "1.0.0"
+name = "MeshShip Lite — Game Asset Exporter"
+tagline = "Non-destructive UE5, Unity & Godot exporter & mesh audit"
+maintainer = "PolyForgeWorks <codesummer369@gmail.com>"
+type = "add-on"
+
+website = "https://polyforgeworks.gumroad.com/l/meshship-lite"
+
+tags = ["Import-Export", "Game Engine", "Mesh"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Export FBX and glTF game assets to user-selected folders on disk"
